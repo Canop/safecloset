@@ -21,15 +21,15 @@ pub fn random_bytes(count: usize) -> Box<[u8]> {
 
 /// Generate a random length array of random bytes.
 ///
-/// min_size and max_size are both included.
+/// The end of the range is excluded.
 #[allow(dead_code)]
 pub fn random_bytes_random_size(range: Range<usize>) -> Box<[u8]> {
     random_bytes(rng().random_range(range))
 }
 
-/// Generate a random nonce for AES-GCM.
+/// Generate a random nonce for AES-GCM-SIV.
 ///
-/// AES-GCM nonces are 12 bytes (96 bits)
+/// AES-GCM-SIV nonces are 12 bytes (96 bits)
 pub fn random_nonce() -> Nonce {
     let mut nonce = Nonce::default();
     rng().fill_bytes(&mut nonce[0..12]);
