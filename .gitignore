@@ -9,7 +9,6 @@ test-closets/*.old
 /zigbuild
 /build
 /releases
-/deploy.sh
 /*-deploy.sh
 /*-test.sh
 /trav
