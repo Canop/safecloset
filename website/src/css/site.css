@@ -322,6 +322,7 @@ nav.site-nav .selected > a {
 	aside.page-nav {
 		flex: 0 0 25%;
 		max-width: 25%;
+		box-sizing: border-box;
 		position: relative;
 		padding-right: 20px;
 	}
