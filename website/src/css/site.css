@@ -2,6 +2,7 @@
 
 :root {
 	--text: #444;
+	--strong-text: #b52222;
 	--accent: #d43847;
 	--dark-accent: var(--accent);
 	--bg: #eee;
@@ -348,7 +349,8 @@ nav.page-toc a.toc-title {
 	color: var(--text);
 }
 nav.page-toc .toc-content {
-	background: var(--nav-bg);
+	background: #b5222214;
+	border-left: 3px solid var(--nav-bg);
 	padding-top: 10px;
 	padding-bottom: 10px;
 	border-radius: 5px;
@@ -359,36 +361,50 @@ nav.page-toc .toc-content {
 }
 
 nav.page-toc .toc-item:hover {
-	background: var(--hovered-menu-bg);
+	background: var(--nav-bg);
 }
 nav.page-toc a {
 	display: inline-block;
 	width: 100%;
+	color: var(--text);
 }
 nav.page-toc .toc-item:hover a {
-	color: var(--hovered-menu-fg);
+	color: var(--nav-fg);
 }
 nav.page-toc .h1, nav.page-toc .h2 {
 	display: flex;
 	align-items: stretch;
 }
+nav.page-toc .toc-item a {
+	display: block;
+	width: auto;
+	flex: 1 1 auto;
+}
 nav.page-toc .h1 {
-	padding: 8px 10px 8px 15px;
 	font-size: 110%;
 }
+nav.page-toc .h1 a {
+	padding: 8px 10px 8px 15px;
+}
 nav.page-toc .h2 {
-	padding: 5px 10px 5px 30px;
 	font-size: 100%;
+}
+nav.page-toc .h2 a {
+	padding: 5px 10px 5px 30px;
 }
 nav.page-toc .h3 {
 	display: none; /* remove this line to show h3 in TOC */
-	padding: 6px 10px 6px 40px;
 	font-size: 85%;
+}
+nav.page-toc .h3 a {
+	padding: 6px 10px 6px 40px;
 }
 nav.page-toc .h4 {
 	display: none; /* remove this line to show h4 in TOC */
-	padding: 6px 10px 6px 50px;
 	font-size: 80%;
+}
+nav.page-toc .h4 a {
+	padding: 6px 10px 6px 50px;
 }
 
 /* article main content */
@@ -473,21 +489,15 @@ h1 {
 	color: var(--strong-text);
 }
 h2 {
-	font-size: 18px;
-}
-h2 {
 	font-size: 20px;
 	color: var(--strong-text);
 	margin: 25px 0 20px 0;
 }
 h3 {
-	font-size: 14px;
-}
-h3 {
 	font-size: 16px;
 	color: var(--strong-text);
 }
-h4, h4 {
+h4 {
 	font-size: 16px;
 	color: var(--strong-text);
 }
