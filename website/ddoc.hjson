@@ -4,8 +4,9 @@
 title: "safecloset"
 description: "Secret Keeper"
 favicon: "img/favicon.ico"
+ddoc-version: "0.19.0" // minimal version of ddoc
 
-pages: {
+site-map: {
     Overview: index.md
     Features: features.md
     Install: install.md
@@ -13,56 +14,66 @@ pages: {
     Community: community.md
 }
 
-// Nav links can have { img, url, class, label}, all optional
-// URL starting with '/' are relative to the site's root
-header: {
-    before-menu: [
-        {
-            img: img/dystroy-rust-white.svg
-            url: https://dystroy.org
-            alt: dystroy.org homepage
-            class: external-nav-link
+body: {
+    header: {
+        nav.before-menu: {
+            ddoc-link.external-nav-link: {
+                img: img/dystroy-rust-white.svg
+                href: https://dystroy.org
+                alt: dystroy.org homepage
+            }
+            ddoc-link.home-link: {
+                label: SafeCloset
+                href: /index.md
+                alt: SafeCloset homepage
+            }
         }
-        {
-            label: SafeCloset
-            url: /index.md
-            alt: SafeCloset homepage
-            class: home-link
+        ddoc-menu: {
+            hamburger-checkbox: true
         }
-    ]
-    middle: menu
-    after-menu: [
-        {   
-            img: img/ddoc-left-arrow.svg
-            href: --previous
-            class: previous-page-link
-            alt: Previous Page
+        nav.after-menu: {
+            ddoc-link.previous-page-link: {
+                img: img/ddoc-left-arrow.svg
+                href: --previous
+                alt: Previous Page
+            }
+            ddoc-link.search-opener: {
+                img: img/ddoc-search.svg
+                href: --search
+                alt: Search
+            }
+            ddoc-link.next-page-link: {
+                img: img/ddoc-right-arrow.svg
+                href: --next
+                alt: Next Page
+            }
+            ddoc-link.external-nav-link: {
+                img: img/github-mark-white.svg
+                href: https://github.com/Canop/safecloset
+                alt: GitHub
+            }
         }
-        {
-            img: img/ddoc-search.svg
-            href: --search
-            class: search-opener
-            alt: Search
+    }
+    article: {
+        aside.page-nav: {
+            ddoc-toc: {
+                activate-visible-item: true
+            }
         }
-        {
-            img: img/ddoc-right-arrow.svg
-            href: --next
-            class: next-page-link
-            alt: Next Page
+        ddoc-main: {}
+        nav.prev-next: { // shown on mobile only
+            ddoc-link.previous-page-link: {
+                inline: img/ddoc-left-arrow.svg
+                href: --previous
+                alt: Previous Page
+                label: --previous-page-title
+            }
+            ddoc-link.next-page-link: {
+                label: --next-page-title
+                inline: img/ddoc-right-arrow.svg
+                href: --next
+                alt: Next Page
+            }
         }
-        {
-            img: img/github-mark-white.svg
-            class: external-nav-link
-            alt: GitHub
-            url: https://github.com/Canop/safecloset
-        }
-    ]
+    }
 }
-
-// UI options
-ui: {
-    // if true, the generated HTML includes a checkbox which
-    // can be styled into a hamburger menu for small screens
-    hamburger_checkbox: true
-}
-

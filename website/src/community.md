@@ -3,7 +3,7 @@
 
 **SafeCloset** is developed by [Denys Séguret](https://twitter.com/DenysSeguret), also known as [Canop](https://github.com/Canop) or [dystroy](https://dystroy.org).
 
-**SafeCloset** is free for everybody, and everbody's welcome to ask for advice or new features. But if you *want* to help me find time to improve it, and to develop [other free programs](https://dystroy.org), consider [sponsoring me](https://github.com/sponsors/Canop). There's absolutely no moral obligation to do so, though.
+**SafeCloset** is free for everybody, and everybody's welcome to ask for advice or new features. But if you *want* to help me find time to improve it, and to develop [other free programs](https://dystroy.org), consider [sponsoring me](https://github.com/sponsors/Canop). There's absolutely no moral obligation to do so, though.
 
 # Chat
 
@@ -16,9 +16,9 @@ The best place to chat about safecloset, to talk about features or bugs, is the 
 
 We use [GitHub's issue manager](https://github.com/Canop/safecloset/issues).
 
-Before posting a new issue, check your problem hasn't already been raised and in case of doubt **please come first discuss it on the chat**.
+Before posting a new issue, check your problem hasn't already been raised and in case of doubt **please come and discuss it on the chat first**.
 
-# Independant security audit
+# Independent security audit
 
 None has been done yet.
 I'd welcome help on this topic.
