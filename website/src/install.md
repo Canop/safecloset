@@ -31,7 +31,7 @@ Once it's installed, use cargo to install safecloset:
 
 *(if you encountered a problem and solved it, please tell me so that we can help other users)*
 
-## Why --locked
+## Why `--locked`
 
 The `--locked` argument forces the dependencies to be in the same version as when I released.
 This protects against some possible attacks on the dependency chain.

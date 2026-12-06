@@ -40,7 +40,7 @@ SafeCloset is always launched with the path to the closet file to create or open
 safecloset my/secrets.closet
 ```
 
-## Alias and --open
+## Alias and `--open`
 
 You may find convenient to have a shortcut to open your most common closet.
 

@@ -560,6 +560,13 @@ h4 {
 	font-size: 16px;
 	color: var(--strong-text);
 }
+h1 code, h2 code, h3 code, h4 code {
+	color: inherit;
+	font-weight: inherit;
+	font-size: 90%;
+	background: #b5222214;
+	padding: 0 4px;
+}
 
 /* search */
 .ddoc-search-panel-wrapper {
